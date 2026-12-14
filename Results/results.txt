@@ -1,0 +1,120 @@
+Candy Land simulation: 1,000,000 games per player count, seed 4271737992, 4 CPU core(s)
+
+=== 2 players: 1,000,000 games ===
+
+Who wins, by turn order
+    Seat          Wins   Win rate   95% range   vs. fair share (50.0%)
+    1st        511,655     51.17%      ±0.10%   +1.17 points (+2.3%)
+    2nd        488,345     48.83%      ±0.10%   -1.17 points (-2.3%)
+
+Game length (turns = all players' turns added up, including turns lost to licorice)
+    average 31.1   median 29   middle 80% of games: 14-51   std dev 14.9
+    shortest 5 turns (seed 192991584605)   longest 176 turns (seed 279162474754786)
+    winner's own turns: average 15.8   median 15
+
+Per game, on average (all players together)
+    cards drawn 30.7   picture cards 3.39   sent back by a picture card 1.43   licorice stops 0.41
+    shortcuts taken: Peppermint Pass 0.24   Gummy Pass 0.28
+    winner took at least one shortcut in 23.9% of games
+    deck reshuffled in 2.3% of games   reshuffles per game 0.023
+
+How long games last
+         0-9 turns   3.33%     33,292 games  ######
+       10-19 turns  20.84%    208,356 games  ######################################
+       20-29 turns  27.30%    272,952 games  ##################################################
+       30-39 turns  21.83%    218,274 games  ########################################
+       40-49 turns  15.43%    154,283 games  ############################
+       50-59 turns   6.93%     69,321 games  #############
+       60-69 turns   2.91%     29,079 games  #####
+       70-79 turns   0.90%      8,996 games  ##
+       80-89 turns   0.30%      2,989 games  #
+       90-99 turns   0.13%      1,267 games  
+     100-109 turns   0.07%        683 games  
+     110-119 turns   0.03%        346 games  
+     120-129 turns   0.01%        120 games  
+     130-139 turns  <0.01%         38 games  
+     140-149 turns  <0.01%          2 games  
+        150+ turns  <0.01%          2 games  
+
+=== 3 players: 1,000,000 games ===
+
+Who wins, by turn order
+    Seat          Wins   Win rate   95% range   vs. fair share (33.3%)
+    1st        346,704     34.67%      ±0.09%   +1.34 points (+4.0%)
+    2nd        332,254     33.23%      ±0.09%   -0.11 points (-0.3%)
+    3rd        321,042     32.10%      ±0.09%   -1.23 points (-3.7%)
+
+Game length (turns = all players' turns added up, including turns lost to licorice)
+    average 37.7   median 35   middle 80% of games: 17-61   std dev 16.9
+    shortest 7 turns (seed 76632561507)   longest 188 turns (seed 218373737554722)
+    winner's own turns: average 12.9   median 12
+
+Per game, on average (all players together)
+    cards drawn 37.2   picture cards 4.14   sent back by a picture card 1.60   licorice stops 0.49
+    shortcuts taken: Peppermint Pass 0.36   Gummy Pass 0.38
+    winner took at least one shortcut in 22.0% of games
+    deck reshuffled in 6.3% of games   reshuffles per game 0.063
+
+How long games last
+         0-9 turns   0.83%      8,336 games  ##
+       10-19 turns  12.94%    129,382 games  ############################
+       20-29 turns  22.11%    221,145 games  ################################################
+       30-39 turns  23.21%    232,074 games  ##################################################
+       40-49 turns  17.50%    174,995 games  ######################################
+       50-59 turns  12.20%    121,950 games  ##########################
+       60-69 turns   7.12%     71,207 games  ###############
+       70-79 turns   2.61%     26,071 games  ######
+       80-89 turns   0.84%      8,387 games  ##
+       90-99 turns   0.36%      3,633 games  #
+     100-109 turns   0.16%      1,645 games  
+     110-119 turns   0.07%        721 games  
+     120-129 turns   0.03%        343 games  
+     130-139 turns   0.01%         85 games  
+     140-149 turns  <0.01%         14 games  
+        150+ turns  <0.01%         12 games  
+
+=== 4 players: 1,000,000 games ===
+
+Who wins, by turn order
+    Seat          Wins   Win rate   95% range   vs. fair share (25.0%)
+    1st        264,022     26.40%      ±0.09%   +1.40 points (+5.6%)
+    2nd        253,409     25.34%      ±0.09%   +0.34 points (+1.4%)
+    3rd        244,795     24.48%      ±0.08%   -0.52 points (-2.1%)
+    4th        237,774     23.78%      ±0.08%   -1.22 points (-4.9%)
+
+Game length (turns = all players' turns added up, including turns lost to licorice)
+    average 43.4   median 41   middle 80% of games: 21-69   std dev 18.7
+    shortest 9 turns (seed 25045189926)   longest 183 turns (seed 31964226745753)
+    winner's own turns: average 11.2   median 11
+
+Per game, on average (all players together)
+    cards drawn 42.9   picture cards 4.79   sent back by a picture card 1.73   licorice stops 0.56
+    shortcuts taken: Peppermint Pass 0.49   Gummy Pass 0.47
+    winner took at least one shortcut in 20.4% of games
+    deck reshuffled in 13.0% of games   reshuffles per game 0.130
+
+How long games last
+         0-9 turns   0.28%      2,815 games  #
+       10-19 turns   7.57%     75,676 games  ##################
+       20-29 turns  17.50%    174,986 games  ##########################################
+       30-39 turns  20.97%    209,698 games  ##################################################
+       40-49 turns  19.95%    199,536 games  ################################################
+       50-59 turns  14.76%    147,632 games  ###################################
+       60-69 turns   9.31%     93,131 games  ######################
+       70-79 turns   5.60%     55,960 games  #############
+       80-89 turns   2.49%     24,888 games  ######
+       90-99 turns   0.94%      9,365 games  ##
+     100-109 turns   0.38%      3,767 games  #
+     110-119 turns   0.16%      1,562 games  
+     120-129 turns   0.07%        653 games  
+     130-139 turns   0.02%        243 games  
+     140-149 turns   0.01%         62 games  
+        150+ turns  <0.01%         26 games  
+
+=== Summary ===
+    Players    1st player wins  fair share  avg turns  median
+    2                   51.17%       50.0%       31.1      29
+    3                   34.67%       33.3%       37.7      35
+    4                   26.40%       25.0%       43.4      41
+
+Done in 71.4 s. Seed 4271737992.

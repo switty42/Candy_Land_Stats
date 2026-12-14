@@ -1,0 +1,28 @@
+{
+  "name": "Candy Land - Kingdom of Sweet Adventures card deck",
+  "description": "Counted from photos in pics/cards. 'blocks' = number of color squares on the card (1 = move to next space of that color, 2 = move to the second space of that color). Picture cards move the pawn forward or backward to the matching pink picture space.",
+  "total_cards": 64,
+  "shuffle_at_game_start": true,
+  "reshuffle_discards_when_draw_pile_empty": true,
+  "cards": [
+    {"type": "color", "color": "red",    "blocks": 1, "count": 6},
+    {"type": "color", "color": "red",    "blocks": 2, "count": 4},
+    {"type": "color", "color": "purple", "blocks": 1, "count": 5},
+    {"type": "color", "color": "purple", "blocks": 2, "count": 4},
+    {"type": "color", "color": "yellow", "blocks": 1, "count": 6},
+    {"type": "color", "color": "yellow", "blocks": 2, "count": 4},
+    {"type": "color", "color": "blue",   "blocks": 1, "count": 6},
+    {"type": "color", "color": "blue",   "blocks": 2, "count": 4},
+    {"type": "color", "color": "orange", "blocks": 1, "count": 6},
+    {"type": "color", "color": "orange", "blocks": 2, "count": 3},
+    {"type": "color", "color": "green",  "blocks": 1, "count": 6},
+    {"type": "color", "color": "green",  "blocks": 2, "count": 3},
+    {"type": "picture", "picture": "cupcake",     "count": 1},
+    {"type": "picture", "picture": "ice_cream",   "count": 1},
+    {"type": "picture", "picture": "gummy_star",  "count": 1},
+    {"type": "picture", "picture": "gingerbread", "count": 1},
+    {"type": "picture", "picture": "lollipop",    "count": 1},
+    {"type": "picture", "picture": "popsicle",    "count": 1},
+    {"type": "picture", "picture": "chocolate",   "count": 1}
+  ]
+}
